@@ -85,39 +85,7 @@ A multi-agent AI system that monitors global energy corridors 24/7, models disru
 
 ---
 
-## Quick Start
 
-### Local Development
-
-```bash
-npm run setup
-npm run start
-```
-
-- **Dashboard**: http://localhost:5173
-- **API**: http://localhost:8787
-- **Health Check**: `curl http://localhost:8787/api/health`
-
-### API Endpoints
-
-```bash
-# Geopolitical risk scores
-GET /api/agents/geopolitical-risk
-
-# Procurement rankings (real data)
-GET /api/agents/procurement
-
-# Scenario forecasts
-GET /api/agents/scenario-forecast
-
-# Trigger disruption scenario
-POST /api/scenarios/hormuz_closure/trigger
-
-# System state
-GET /api/state
-```
-
----
 
 ## Live Demo
 
@@ -173,33 +141,7 @@ GET /api/state
 
 ---
 
-## Deployment
 
-### Option 1: Vercel + Railway (Recommended)
-
-**Frontend (Vercel):**
-1. Go to vercel.com
-2. Import GitHub repo
-3. Deploy (auto-detects Vite)
-
-**Backend (Railway):**
-1. Go to railway.app
-2. Connect GitHub repo
-3. Set Root Directory: `server`
-4. Deploy
-
-**Total time:** ~8 minutes | **Cost:** $0 (free tier)
-
-### Option 2: Single Server (Docker)
-
-```bash
-docker build -t chokepoint .
-docker run -p 3000:5173 -p 8787:8787 chokepoint
-```
-
-See `DEPLOYMENT.md` for detailed instructions.
-
----
 
 ## Project Structure
 
@@ -254,29 +196,7 @@ chokepoint/
 
 ---
 
-## Hackathon Deliverables
 
-✅ **Working Product**
-- 3 live AI agents, real market data
-- Interactive dashboard with scenario triggers
-- Professional PDF export
-
-✅ **Production Code**
-- React 19 + TypeScript (strict mode)
-- Express backend with error handling
-- Clean, commented-free codebase
-
-✅ **Documentation**
-- README (this file)
-- DEPLOYMENT.md (step-by-step)
-- CHOKEPOINT-Submission.pdf (executive brief)
-
-✅ **Live Demo**
-- GitHub repository with full source
-- Deployable to Vercel + Railway in 8 minutes
-- All APIs tested and operational
-
----
 
 ## Competitive Advantage
 
@@ -300,29 +220,10 @@ chokepoint/
 
 ## Team
 
-Built for **ET AI Hackathon 2026** by engineers passionate about energy security and AI-driven decision-making.
+Built for **ET AI Hackathon 2026** by a passionate engineer about AI-driven decision-making.
 
 ---
 
-## Getting Involved
-
-**Try it locally:**
-```bash
-git clone https://github.com/Raunaksingh2005/Chokepoint_ET.git
-cd Chokepoint_ET
-npm run setup
-npm run start
-```
-
-**Deploy to production:**
-Follow `DEPLOYMENT.md` (Vercel + Railway, 8 minutes, $0)
-
-**Explore the code:**
-- `src/App.tsx` — Dashboard architecture
-- `server/src/agents/` — Three live agents
-- `server/src/services/freeDataSources.ts` — Real API integration
-
----
 
 ## License
 
